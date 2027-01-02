@@ -1,0 +1,679 @@
+{
+ "id": "wohnzimmer",
+ "titel": "Wohnzimmer",
+ "basis": "raum-antippen/wohnzimmer/img/basis.webp",
+ "slots": [
+  {
+   "id": "sofa",
+   "titel": "Sofa",
+   "punkt": [
+    52.419135332107544,
+    58.40534770488739
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/sofa-leer.webp",
+    "pos": [
+     19.5,
+     45.716510903426794,
+     80.0,
+     27.41433021806853
+    ]
+   },
+   "art": [
+    {
+     "n": "Wolke",
+     "pos": [
+      19.5,
+      45.716510903426794,
+      80.0,
+      27.41433021806853
+     ],
+     "f": [
+      {
+       "n": "Creme",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a0-f0.webp"
+      },
+      {
+       "n": "Salbei",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a0-f1.webp"
+      },
+      {
+       "n": "Terrakotta",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a0-f2.webp"
+      },
+      {
+       "n": "Nachtblau",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Holzrahmen",
+     "pos": [
+      21.625,
+      46.573208722741434,
+      77.875,
+      27.9595015576324
+     ],
+     "f": [
+      {
+       "n": "Natur",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a1-f0.webp"
+      },
+      {
+       "n": "Senf",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a1-f1.webp"
+      },
+      {
+       "n": "Taubenblau",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a1-f2.webp"
+      },
+      {
+       "n": "Rosé",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Lounge",
+     "pos": [
+      20.5,
+      45.40498442367601,
+      79.0,
+      28.971962616822427
+     ],
+     "f": [
+      {
+       "n": "Hellgrau",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a2-f0.webp"
+      },
+      {
+       "n": "Moosgrün",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a2-f1.webp"
+      },
+      {
+       "n": "Cognac",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a2-f2.webp"
+      },
+      {
+       "n": "Anthrazit",
+       "t": "raum-antippen/wohnzimmer/img/sofa-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/sofa-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "titel": "Lampe",
+   "punkt": [
+    65.75,
+    34.26791277258567
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/lampe-leer.webp",
+    "pos": [
+     53.37499999999999,
+     6.775700934579438,
+     26.5,
+     34.345794392523366
+    ]
+   },
+   "art": [
+    {
+     "n": "Glaskugel",
+     "pos": [
+      53.37499999999999,
+      6.775700934579438,
+      26.5,
+      34.345794392523366
+     ],
+     "f": [
+      {
+       "n": "Klar",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a0-f0.webp"
+      },
+      {
+       "n": "Bernstein",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a0-f1.webp"
+      },
+      {
+       "n": "Rauch",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a0-f2.webp"
+      },
+      {
+       "n": "Mint",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Rattan",
+     "pos": [
+      49.25,
+      6.775700934579438,
+      36.75,
+      27.49221183800623
+     ],
+     "f": [
+      {
+       "n": "Natur",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a1-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a1-f1.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a1-f2.webp"
+      },
+      {
+       "n": "Terrakotta",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Leuchter",
+     "pos": [
+      49.625,
+      6.775700934579438,
+      35.5,
+      29.906542056074763
+     ],
+     "f": [
+      {
+       "n": "Messing",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a2-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a2-f1.webp"
+      },
+      {
+       "n": "Silber",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a2-f2.webp"
+      },
+      {
+       "n": "Kupfer",
+       "t": "raum-antippen/wohnzimmer/img/lampe-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/lampe-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bild",
+   "titel": "Wandbild",
+   "punkt": [
+    55.0,
+    44.0
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/bild-leer.webp",
+    "pos": [
+     48.875,
+     29.361370716510905,
+     26.125,
+     22.66355140186916
+    ]
+   },
+   "art": [
+    {
+     "n": "Abendsonne",
+     "pos": [
+      48.875,
+      29.361370716510905,
+      26.125,
+      22.66355140186916
+     ],
+     "f": [
+      {
+       "n": "Eiche",
+       "t": "raum-antippen/wohnzimmer/img/bild-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a0-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/bild-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a0-f1.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/bild-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a0-f2.webp"
+      },
+      {
+       "n": "Nussbaum",
+       "t": "raum-antippen/wohnzimmer/img/bild-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Berge",
+     "pos": [
+      48.125,
+      28.894080996884735,
+      27.625,
+      23.598130841121495
+     ],
+     "f": [
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/bild-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a1-f0.webp"
+      },
+      {
+       "n": "Eiche",
+       "t": "raum-antippen/wohnzimmer/img/bild-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a1-f1.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/bild-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a1-f2.webp"
+      },
+      {
+       "n": "Gold",
+       "t": "raum-antippen/wohnzimmer/img/bild-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Bilderpaar",
+     "pos": [
+      43.375,
+      30.919003115264797,
+      37.625,
+      19.626168224299064
+     ],
+     "f": [
+      {
+       "n": "Gold",
+       "t": "raum-antippen/wohnzimmer/img/bild-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a2-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/bild-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a2-f1.webp"
+      },
+      {
+       "n": "Eiche",
+       "t": "raum-antippen/wohnzimmer/img/bild-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a2-f2.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/bild-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/bild-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tisch",
+   "titel": "Couchtisch",
+   "punkt": [
+    66.0,
+    69.0809968847352
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/tisch-leer.webp",
+    "pos": [
+     42.125,
+     58.48909657320872,
+     55.00000000000001,
+     27.33644859813084
+    ]
+   },
+   "art": [
+    {
+     "n": "Rund",
+     "pos": [
+      42.125,
+      58.48909657320872,
+      55.00000000000001,
+      27.33644859813084
+     ],
+     "f": [
+      {
+       "n": "Eiche",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a0-f0.webp"
+      },
+      {
+       "n": "Nussbaum",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a0-f1.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a0-f2.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Skulptur",
+     "pos": [
+      40.875,
+      59.19003115264797,
+      57.99999999999999,
+      28.971962616822427
+     ],
+     "f": [
+      {
+       "n": "Marmor",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a1-f0.webp"
+      },
+      {
+       "n": "Salbei",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a1-f1.webp"
+      },
+      {
+       "n": "Sand",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a1-f2.webp"
+      },
+      {
+       "n": "Graphit",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Travertin",
+     "pos": [
+      40.0,
+      58.48909657320872,
+      57.375,
+      26.479750778816197
+     ],
+     "f": [
+      {
+       "n": "Sand",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a2-f0.webp"
+      },
+      {
+       "n": "Terrakotta",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a2-f1.webp"
+      },
+      {
+       "n": "Grau",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a2-f2.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/tisch-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/tisch-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teppich",
+   "titel": "Teppich",
+   "punkt": [
+    50,
+    91.22567045688629
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/teppich-leer.webp",
+    "pos": [
+     0.5,
+     64.8753894080997,
+     99.0,
+     34.81308411214953
+    ]
+   },
+   "art": [
+    {
+     "n": "Streifen",
+     "pos": [
+      0.5,
+      64.8753894080997,
+      99.0,
+      34.81308411214953
+     ],
+     "f": [
+      {
+       "n": "Terra",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a0-f0.webp"
+      },
+      {
+       "n": "Blau",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a0-f1.webp"
+      },
+      {
+       "n": "Grün",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a0-f2.webp"
+      },
+      {
+       "n": "Rosé",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Raute",
+     "pos": [
+      0.5,
+      64.8753894080997,
+      99.0,
+      34.81308411214953
+     ],
+     "f": [
+      {
+       "n": "Creme",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a1-f0.webp"
+      },
+      {
+       "n": "Sand",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a1-f1.webp"
+      },
+      {
+       "n": "Hellblau",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a1-f2.webp"
+      },
+      {
+       "n": "Altrosa",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Bordüre",
+     "pos": [
+      0.5,
+      64.8753894080997,
+      99.0,
+      34.81308411214953
+     ],
+     "f": [
+      {
+       "n": "Salbei",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a2-f0.webp"
+      },
+      {
+       "n": "Navy",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a2-f1.webp"
+      },
+      {
+       "n": "Rost",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a2-f2.webp"
+      },
+      {
+       "n": "Grau",
+       "t": "raum-antippen/wohnzimmer/img/teppich-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/teppich-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deko",
+   "titel": "Deko",
+   "punkt": [
+    76.39590501785278,
+    87.65845503658056
+   ],
+   "leer": {
+    "b": "raum-antippen/wohnzimmer/img/deko-leer.webp",
+    "pos": [
+     54.125,
+     76.4797507788162,
+     44.5,
+     23.20872274143302
+    ]
+   },
+   "art": [
+    {
+     "n": "Weidenkorb",
+     "pos": [
+      54.125,
+      76.4797507788162,
+      44.5,
+      23.20872274143302
+     ],
+     "f": [
+      {
+       "n": "Natur",
+       "t": "raum-antippen/wohnzimmer/img/deko-a0-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a0-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/deko-a0-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a0-f1.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/deko-a0-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a0-f2.webp"
+      },
+      {
+       "n": "Grau",
+       "t": "raum-antippen/wohnzimmer/img/deko-a0-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a0-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Pflanze",
+     "pos": [
+      81.5,
+      49.22118380062305,
+      18.0,
+      29.049844236760126
+     ],
+     "f": [
+      {
+       "n": "Grün",
+       "t": "raum-antippen/wohnzimmer/img/deko-a1-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a1-f0.webp"
+      },
+      {
+       "n": "Salbei",
+       "t": "raum-antippen/wohnzimmer/img/deko-a1-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a1-f1.webp"
+      },
+      {
+       "n": "Terrakotta",
+       "t": "raum-antippen/wohnzimmer/img/deko-a1-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a1-f2.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/deko-a1-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a1-f3.webp"
+      }
+     ]
+    },
+    {
+     "n": "Beistelltisch",
+     "pos": [
+      85.0,
+      53.660436137071656,
+      14.499999999999998,
+      18.457943925233643
+     ],
+     "f": [
+      {
+       "n": "Holz",
+       "t": "raum-antippen/wohnzimmer/img/deko-a2-f0-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a2-f0.webp"
+      },
+      {
+       "n": "Schwarz",
+       "t": "raum-antippen/wohnzimmer/img/deko-a2-f1-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a2-f1.webp"
+      },
+      {
+       "n": "Weiß",
+       "t": "raum-antippen/wohnzimmer/img/deko-a2-f2-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a2-f2.webp"
+      },
+      {
+       "n": "Eiche",
+       "t": "raum-antippen/wohnzimmer/img/deko-a2-f3-t.webp",
+       "b": "raum-antippen/wohnzimmer/img/deko-a2-f3.webp"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
